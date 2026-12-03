@@ -26,7 +26,7 @@ Reproducibility and Software Availability
 
 All bioinformatics analyses were conducted using publicly available software and tools. Softwares  including version number and parameters are provided above to facilitate reproducibility. The original software packages, documentation, and installation instructions can be accessed through their respective official repositories or publications.
 
-# Scripts (the scripts/ folder contains R scripts that were used to process downstream results and plot figures.）
+# Scripts (the scripts/ folder contains R scripts that were used for downstream analyses and figure prepration）
 
 ### U18AMPdb code Figure 1: 
 Biological function and physicochemical properties of U18AMPdb peptide were systematically characterized. Biological activities, amino acid composition, peptide length, net charge, isoelectric point, Boman index, hydrophobicity, and hydrophobic moment were summarized and compared with external AMP resources. Between-database differences were assessed using two-sided Wilcoxon rank-sum tests, with Benjamini-Hochberg correction for multiple comparisons. [U18AMPdb_code_Figure_1.R](./Scripts/U18AMPdb_code_Figure_1.R.R)

@@ -22,10 +22,6 @@ Predicted AMP sequences were compared against existing reference databases using
 
 Taxonomic profiling of microbial communities was performed using MetaPhlAn (v4.2.6) with the vJan26 database, and taxonomic classification of MAGs was performed using GTDB-Tk (v2.5.2). See xxx
 
-### (6) Reconstruction of MAGs from maternal samples
-
-MAG reconstruction from maternal samples was performed using metaWRAP (v1.3.2). See xxx
-
 Reproducibility and Software Availability
 
 All bioinformatics analyses were conducted using publicly available software and tools. Softwares  including version number and parameters are provided above to facilitate reproducibility. The original software packages, documentation, and installation instructions can be accessed through their respective official repositories or publications.

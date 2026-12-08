@@ -2,7 +2,7 @@
 This repository describes the bioinformatics workflow used in this study for the identification, characterization, abundance quantification, and taxonomic annotation of AMPs from metagenomic datasets. The workflow was developed using publicly available bioinformatics tools and software packages. The main analytical steps and corresponding software are summarized below.
 
 ### (1) Sequencing data processing and genome quality assessment
-Raw metagenomic and metatranscriptomic sequencing data were processed using KneadData (v1.2.0) and SortMeRNA (v4.3.7). Metagenomic assemblies were generated using MEGAHIT (v1.2.9). The quality and potential contamination of MAGs were evaluated using CheckM (v1.2.3) and GUNC (v1.0.6). See 1_Sequencing_data_processing_and_genome_quality_assessment.txt
+Raw metagenomic and metatranscriptomic sequencing data were processed using KneadData (v1.2.0) and SortMeRNA (v4.3.7). Metagenomic assemblies were generated using MEGAHIT (v1.2.9). The quality and potential contamination of MAGs were evaluated using CheckM (v1.2.3) and GUNC (v1.0.6). See  [1_Sequencing_data_processing_and_genome_quality_assessment.sh](./Code/1_Sequencing_data_processing_and_genome_quality_assessment.sh)
 
 ### (2) Identification and characterization of AMPs
 The smORFs were identified from the genomic sequences using Prodigal (v2.6.3). Candidate antimicrobial peptides were predicted using Macrel and iAMPCN. Redundant sequences were clustered using CD-HIT (v4.8.1) to obtain non-redundant smORF/AMP sequence sets. See 2_Identification_and_characterization_of_AMPs.txt

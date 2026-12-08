@@ -1,4 +1,4 @@
-# Bioinformatics Analysis Workflow
+## Bioinformatics Analysis Workflow
 This repository describes the bioinformatics workflow (the code/ folder) used in this study for the identification, characterization, abundance quantification, and taxonomic annotation of AMPs from metagenomic datasets. The workflow was developed using publicly available bioinformatics tools and software packages. The main analytical steps and corresponding software are summarized below.
 
 ### (1) Sequencing data processing and genome quality assessment
@@ -23,7 +23,7 @@ Reproducibility and Software Availability
 All bioinformatics analyses were conducted using publicly available software and tools. Softwares including version number and parameters are provided above to facilitate reproducibility. The original software packages, documentation, and installation instructions can be accessed through their respective official repositories or publications.
 
 
-# Scripts (the scripts/ folder contains R scripts that were used for downstream analyses and figure prepration）
+## Scripts (the scripts/ folder contains R scripts that were used for downstream analyses and figure prepration）
 
 ### U18AMPdb code Figure 1:
 The Figure 1 analysis script compares the amino acid composition and physicochemical properties of U18AMPdb peptides with those of peptides from external AMP databases. The physicochemical properties examined include peptide length, net charge, isoelectric point, Boman index, hydrophobicity, and hydrophobic moment.Between-database differences were assessed using two-sided Wilcoxon rank-sum tests, with Benjamini-Hochberg correction for multiple comparisons. See [U18AMPdb_code_Figure_1.R](./Scripts/U18AMPdb_code_Figure_1.R)

@@ -5,19 +5,19 @@ This repository describes the bioinformatics workflow used in this study for the
 Raw metagenomic and metatranscriptomic sequencing data were processed using KneadData (v1.2.0) and SortMeRNA (v4.3.7). Metagenomic assemblies were generated using MEGAHIT (v1.2.9). The quality and potential contamination of MAGs were evaluated using CheckM (v1.2.3) and GUNC (v1.0.6). See  [1_Sequencing_data_processing_and_genome_quality_assessment.sh](./Code/1_Sequencing_data_processing_and_genome_quality_assessment.sh)
 
 ### (2) Identification and characterization of AMPs
-The smORFs were identified from the genomic sequences using Prodigal (v2.6.3). Candidate antimicrobial peptides were predicted using Macrel and iAMPCN. Redundant sequences were clustered using CD-HIT (v4.8.1) to obtain non-redundant smORF/AMP sequence sets. See 2_Identification_and_characterization_of_AMPs.txt
+The smORFs were identified from the genomic sequences using Prodigal (v2.6.3). Candidate antimicrobial peptides were predicted using Macrel and iAMPCN. Redundant sequences were clustered using CD-HIT (v4.8.1) to obtain non-redundant smORF/AMP sequence sets. See [2_Identification_and_characterization_of_AMPs.sh](./Code/2_Identification_and_characterization_of_AMPs.sh)
 
 ### (3) Quantification of AMP gene coverage and abundance
-The coverage and abundance of AMP gene in metagenomic and metatranscriptomic datasets were quantified using CoverM (v0.7.0), with BWA used as the read mapper. See 3_Quantification_of_AMP_gene_coverage_and_abundance.txt
+The coverage and abundance of AMP gene in metagenomic and metatranscriptomic datasets were quantified using CoverM (v0.7.0), with BWA used as the read mapper. See [3_Quantification_of_AMP_gene_coverage_and_abundance.sh](./Code/3_Quantification_of_AMP_gene_coverage_and_abundance.sh)
 
 ### (4) Comparison with existing AMP databases
-Predicted AMP sequences were compared against existing reference databases using MMseqs2 (v17-b804f) with “easy-search” mode and BLASTp (v2.12.0) to assess sequence similarity and identify previously characterized AMPs. See 4_Quantification_of_AMP_gene_coverage_and_abundance.txt
+Predicted AMP sequences were compared against existing reference databases using MMseqs2 (v17-b804f) with “easy-search” mode and BLASTp (v2.12.0) to assess sequence similarity and identify previously characterized AMPs. See [4_Quantification_of_AMP_gene_coverage_and_abundance.sh](./Code/4_Quantification_of_AMP_gene_coverage_and_abundance.sh)
 
 ### (5) Taxonomic profiling and classification 
-Taxonomic profiling of microbial communities was performed using MetaPhlAn (v4.2.6) with the vJan26 database, and taxonomic classification of MAGs was performed using GTDB-Tk (v2.5.2), and contigs were classified using the easy-taxonomy workflow in MMseqs2 (v17-b804f). See 5_Taxonomic_profiling_and_classification.txt
+Taxonomic profiling of microbial communities was performed using MetaPhlAn (v4.2.6) with the vJan26 database, and taxonomic classification of MAGs was performed using GTDB-Tk (v2.5.2), and contigs were classified using the easy-taxonomy workflow in MMseqs2 (v17-b804f). See [5_Taxonomic_profiling_and_classification.sh](./Code/5_Taxonomic_profiling_and_classification.sh)
 
 ### (6) Random forest classifiers
-Random forest classifiers were implemented in R using the randomForest package. Feature filtering was performed using caret, and ROC analysis was conducted using pROC. See 6_Random_forest_classifiers.R
+Random forest classifiers were implemented in R using the randomForest package. Feature filtering was performed using caret, and ROC analysis was conducted using pROC. See [6_Random_forest_classifiers.R](./Code/6_Random_forest_classifiers.R)
 
 Reproducibility and Software Availability
 All bioinformatics analyses were conducted using publicly available software and tools. Softwares including version number and parameters are provided above to facilitate reproducibility. The original software packages, documentation, and installation instructions can be accessed through their respective official repositories or publications.

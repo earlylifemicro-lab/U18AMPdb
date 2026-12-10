@@ -17,7 +17,7 @@ Predicted AMP sequences were compared against existing reference databases using
 Taxonomic profiling of microbial communities was performed using MetaPhlAn (v4.2.6) with the vJan26 database, and taxonomic classification of MAGs was performed using GTDB-Tk (v2.5.2), and contigs were classified using the easy-taxonomy workflow in MMseqs2 (v17-b804f). See [5_Taxonomic_profiling_and_classification.sh](./Code/5_Taxonomic_profiling_and_classification.sh)
 
 ### (6) Random forest classifiers
-Random forest classifiers were implemented in R using the randomForest package. Feature filtering was performed using caret, and ROC analysis was conducted using pROC. See [6_Random_forest_classifiers.R](./Code/6_Random_forest_classifiers.R)
+Random forest classifiers were implemented in R using the randomForest package. Feature filtering was performed using caret, and ROC analysis was conducted using pROC. See [6_Random_forest_classifiers.R](./Code/6_Random_forest_classifiers.R) and [model](./Code/model)
 
 Reproducibility and Software Availability
 All bioinformatics analyses were conducted using publicly available software and tools. Softwares including version number and parameters are provided above to facilitate reproducibility. The original software packages, documentation, and installation instructions can be accessed through their respective official repositories or publications.

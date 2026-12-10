@@ -2,4 +2,3 @@ This directory contains four saved R model objects, one for each combination of 
 Files ending in "_AMP_models_4096_feature.rds" correspond to the 4,096-feature AMP analyses.
 Files ending in "_species_models_all_feature.rds" correspond to the analyses using all species features.
 
-
